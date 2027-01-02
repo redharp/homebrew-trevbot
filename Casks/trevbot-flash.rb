@@ -1,14 +1,14 @@
 cask "trevbot-flash" do
-  version "1.1.39"
+  version "1.1.40"
 
   on_arm do
-    sha256 "e302e3ec5c86993324dd5103512081211c74ade83e341f443f008f690aadf594"
-    url "https://api.trev.bot/v1/desktop-download/platform/dfbf009feda8208f6d55acec5d51831d8e780d13/darwin-aarch64/trevbot-flash-1.1.39-arm64.dmg"
+    sha256 "d4ec33cb294c538f1b5af8d7c5110b295fdb4d05385283eac968052112f8dcae"
+    url "https://api.trev.bot/v1/desktop-download/platform/7ef3405cb90dc6709480ab4c31dc94d48163d83d/darwin-aarch64/trevbot-flash-1.1.40-arm64.dmg"
   end
 
   on_intel do
-    sha256 "65e6e8e5c903bf5e780e54f2ef170fdf0b79322f6df433ebb70c9ed51f1d2688"
-    url "https://api.trev.bot/v1/desktop-download/platform/dfbf009feda8208f6d55acec5d51831d8e780d13/darwin-x86_64/trevbot-flash-1.1.39-intel.dmg"
+    sha256 "27b40ea26b387c22d333fd90fc80f0c68c3f22118a22d91b1a5a00f66fd27359"
+    url "https://api.trev.bot/v1/desktop-download/platform/7ef3405cb90dc6709480ab4c31dc94d48163d83d/darwin-x86_64/trevbot-flash-1.1.40-intel.dmg"
   end
 
   name "trev.bot flash"
